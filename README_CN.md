@@ -4,6 +4,8 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green.svg)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.x-orange.svg)
 
+🌐 **语言 / Language**: [English](README.md) | [中文](README_CN.md)
+
 基于 OpenCV 和 MediaPipe 的实时手部追踪程序，支持同时追踪两只手，自动区分左右手并可视化显示。
 
 ## 功能特性
